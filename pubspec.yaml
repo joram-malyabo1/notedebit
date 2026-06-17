@@ -1,0 +1,52 @@
+name: notedebit
+description: "Application Note de Débit DGRNK"
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.6.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.1.0
+  font_awesome_flutter: ^9.1.0
+  flutter_map: ^6.0.0
+  image_picker: ^1.0.7
+  sqflite: ^2.3.2
+  path: ^1.8.3
+  dropdown_search: ^5.0.6
+  intl: ^0.18.1
+  pdf: ^3.10.1
+  printing: ^5.12.0
+  excel: ^2.1.0
+  path_provider: ^2.0.15
+  permission_handler: ^11.0.0
+  flutter_bloc: ^8.1.3
+  delayed_display: ^2.0.0
+  http: ^1.1.0
+  shared_preferences: ^2.2.2
+  flutter_colorpicker: ^1.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_launcher_icons: ^0.13.1
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/icons/app_icon.png
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icons/app_icon.png"
+  min_sdk_android: 21
